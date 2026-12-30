@@ -1,0 +1,59 @@
+# Git
+.git
+.gitattributes
+.gitignore
+
+# OS files
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.iws
+
+# Docker
+.docker/
+docker-compose*.yml
+
+# Python / Backend
+.venv/
+venv/
+ENV/
+env/
+**/__pycache__/
+pycache/
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache/
+**/.mypy_cache/
+**/.coverage
+**/htmlcov/
+
+# Node / Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+build/
+**/.cache/
+**/.vite/
+**/.eslintcache
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Environment and Credentials
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.pub
+*.cert
